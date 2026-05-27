@@ -1,4 +1,3 @@
-````markdown id="5q9k6k"
 # ML Alpha Signal Generator
 
 > A machine learning pipeline for predicting stock price direction using engineered financial features and walk-forward backtesting.
@@ -24,7 +23,3 @@ It uses:
 git clone https://github.com/Yeabsira96/ml-alpha-signal-generator.git
 cd ml-alpha-signal-generator
 pip install -r requirements.txt
-````
-
-```
-```
